@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Helldivers 2 Cheat",
+  "vendor": "Arrowhead",
+  "build": "1.8.2",
+  "archive": {
+    "name": "HD2_external_1.8.2.exe",
+    "size": "38 mb",
+    "password": "NivqmfNxcK",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
