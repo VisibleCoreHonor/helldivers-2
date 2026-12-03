@@ -1,0 +1,16 @@
+# packing notes
+
+01 cut 1.8.2 58d4
+02 tag 1.8.2 966b
+03 mirror 1.8.2 7b4d
+04 verify 1.8.2 3754
+05 stage 1.8.2 a371
+06 upload 1.8.2 1f6f
+07 patch 1.8.2 6b04
+08 cut 1.8.2 1866
+09 tag 1.8.2 5088
+10 mirror 1.8.2 fcd5
+11 verify 1.8.2 c1d2
+12 stage 1.8.2 2ab1
+13 upload 1.8.2 220e
+14 patch 1.8.2 8016
